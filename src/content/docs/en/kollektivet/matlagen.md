@@ -41,25 +41,13 @@ households and allergies.
 | | **Team 1** | **Team 2** | **Team 3** | **Team 4** |
 |:--- | :--- | :--- | :--- | :--- |
 | **Weeks** | 36, 41, 46, 50 | 37, 42, 47 | 38, 43, 48 | 35, 40, 45, 49 |
-| | **Dvir** | **Tove** | **Kickie** | **Julie** |
-| | Mikael | Sara Kavalin | Anna-Karin | Pia |
-| | Sara Östberg | Fahime | Lena | Naama |
-| | Jacqueline | Göran | Sofie | Agneta |
-| | Liuqun | Klara-Yvonne | Antonella | Johan |
-| | Kyle | Viktor | Filippa | Atanas |
-| | Samer | Ziyin | Claes | Brendan |
-| | Farah | Monica | Kristina | Tati |
-| | Nicole | Petter | Linda\*\* | Andreas |
-| | Gabor | Ajit | Napada\*\* | Helene\*\* |
-| | Algis | Lasse | Gunilla\* | Nikola\*\* |
-| | Inga-Lill | Sara Orstadius | Ann-Katrin\*\* | Clara\*\* |
-| | Phil\*\* | Markus\* | Linn\*\* |  |
-| | Jonathan\* | Erik | Yu\*\* | |
-| | | Per | | |
 
 **Weeks off:** 39, 44 (autumn half-term)
-\* - New in the team
-\*\* - New house member
+
+Who is in each cooking team is not listed here on the public website. The list
+is at **<https://dinner.rudbeckia.nu/matlag>**, where you log in with the house
+password. Every team also has its own channel in Mattermost – see
+[Mattermost channels](/en/kollektivet/mattermost-kanaler/#the-cooking-teams).
 
 ## The cooking team's responsibilities
 

@@ -41,26 +41,14 @@ med hushållen och allergierna.
 
 | | **Matlag 1** | **Matlag 2** | **Matlag 3** | **Matlag 4** |
 |:--- | :--- | :--- | :--- | :--- |
-| **Weeks** | 36, 41, 46, 50 | 37, 42, 47 | 38, 43, 48 | 35, 40, 45, 49 |
-| | **Dvir** | **Tove** | **Kickie** | **Julie** |
-| | Mikael | Sara Kavalin | Anna-Karin | Pia |
-| | Sara Östberg | Fahime | Lena | Naama |
-| | Jacqueline | Göran | Sofie | Agneta |
-| | Liuqun | Klara-Yvonne | Antonella | Johan |
-| | Kyle | Viktor | Filippa | Atanas |
-| | Samer | Ziyin | Claes | Brendan |
-| | Farah | Monica | Kristina | Tati |
-| | Nicole | Petter | Linda\*\* | Andreas |
-| | Gabor | Ajit | Napada\*\* | Helene\*\* |
-| | Algis | Lasse | Gunilla\* | Nikola\*\* |
-| | Inga-Lill | Sara Orstadius | Ann-Katrin\*\* | Clara\*\* |
-| | Phil\*\* | Markus\* | Linn\*\* |  |
-| | Jonathan\* | Erik | Yu\*\* | |
-| | | Per | | |
+| **Veckor** | 36, 41, 46, 50 | 37, 42, 47 | 38, 43, 48 | 35, 40, 45, 49 |
 
-**Weeks off:** 39, 44 (Höstlov)
-\* - New in the team
-\*\* - New house member
+**Lediga veckor:** 39, 44 (höstlov)
+
+Vilka som är med i varje matlag står inte här på den öppna webbplatsen. Listan
+finns på **<https://dinner.rudbeckia.nu/matlag>**, där du loggar in med husets
+lösenord. Varje matlag har också sin egen kanal i Mattermost – se
+[Kanaler i Mattermost](/kollektivet/mattermost-kanaler/#matlagen).
 
 ## Matlagets ansvar
 
